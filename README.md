@@ -15,7 +15,7 @@ I build and test low-power embedded systems: firmware, PCBs and the measurements
 
 ### Research highlights
 - 📄 [Complementary failure modes of SRAM-PUF and RF fingerprinting under compound thermal–distance stress](https://doi.org/10.1016/j.adhoc.2026.104413), *Ad Hoc Networks* 194 (2027), 104413 (Elsevier), open access
-- 📄 Batch correlation in physical-layer IoT authentication is modality-specific: carrier-frequency-offset fingerprints leak same-model (batch-proxy) identity while SRAM-PUFs do not, *Journal of Information Security and Applications*, accepted 29 November 2026, in production
+- 📄 [Batch correlation in physical-layer IoT authentication is modality-specific: carrier-frequency-offset fingerprints leak same-model (batch-proxy) identity while SRAM-PUFs do not](https://doi.org/10.1016/j.jisa.2026.104732), *Journal of Information Security and Applications* 105 (2027), 104732, open access
 - 📊 Open dataset: [Zenodo 10.5281/zenodo.19592147](https://doi.org/10.5281/zenodo.19592147) · [IEEE DataPort 10.21227/fecz-fe94](https://doi.org/10.21227/fecz-fe94)
 - 🔬 5,488 validated authentication attempts across 27.4–56.1 °C on a 2×2 cross-platform hardware testbed
 
