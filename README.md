@@ -16,7 +16,12 @@ I build and test low-power embedded systems: firmware, PCBs and the measurements
 ### Research highlights
 - 📄 [Complementary failure modes of SRAM-PUF and RF fingerprinting under compound thermal–distance stress](https://doi.org/10.1016/j.adhoc.2026.104413), *Ad Hoc Networks* 194 (2027), 104413 (Elsevier), open access
 - 📄 [Batch correlation in physical-layer IoT authentication is modality-specific: carrier-frequency-offset fingerprints leak same-model (batch-proxy) identity while SRAM-PUFs do not](https://doi.org/10.1016/j.jisa.2026.104732), *Journal of Information Security and Applications* 105 (2027), 104732, open access
-- 📊 Open dataset: [Zenodo 10.5281/zenodo.19592147](https://doi.org/10.5281/zenodo.19592147) · [IEEE DataPort 10.21227/fecz-fe94](https://doi.org/10.21227/fecz-fe94)
+- 📄 [Host-platform substitution breaks helper-data key reconstruction but not threshold authentication in SRAM-PUFs](https://doi.org/10.1016/j.micpro.2026.105376), Microprocessors and Microsystems 126 (2027), 105376 (Elsevier), open access
+
+- 🎤 [LoRa-PUF: A two-step security solution for LoRaWAN](https://doi.org/10.1109/VTC2023-Spring57618.2023.10199591), IEEE VTC2023-Spring (conference)
+
+- 🎤 Adaptive hybrid physical-layer authentication for low-power LoRaWAN IoT nodes: Four stress conditions and a lightweight decision framework, ICMIAM 2026 (presented 1 September 2026; publication awaited)
+- 📊 Open dataset: [Zenodo 10.5281/zenodo.19592147](https://doi.org/10.5281/zenodo.19592147) · [IEEE DataPort 10.21227/fecz-fe94](https://doi.org/10.21227/fecz-fe94) ·  · [version 4](https://doi.org/10.5281/zenodo.21934627)
 - 🔬 5,488 validated authentication attempts across 27.4–56.1 °C on a 2×2 cross-platform hardware testbed
 
 ### Projects
